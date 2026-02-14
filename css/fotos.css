@@ -12,10 +12,10 @@
 }
 
 .grid-img img{
-   border-radius: 8px;
-   width: 400px;
-   height: 400px;
-  
+  width: 400px;          
+  aspect-ratio: 1 / 1;   
+  object-fit: cover; 
+  border-radius: 8px;
 }
 
 @media (max-width: 768px) {
