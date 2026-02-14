@@ -1,0 +1,80 @@
+.logo{
+  padding-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.logo p{
+   font-family: "Paytone One", sans-serif;
+   font-size: 24px;
+   font-weight: 500;
+  
+}
+
+header{
+   display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.utilidades-do-header{
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.utilidades-do-header a {
+ text-decoration: none;
+ font-family: "Inter", sans-serif;
+ font-size: 16px;
+font-weight: 500;
+}
+
+
+.btn-header{
+  padding: 16px 20px;
+  border-radius: 8px;
+  background-color: #09090B;
+  transition: 0.3s ease-in-out;
+}
+
+.btn-header:hover{
+  background-color: #0269BD;
+}
+
+.ref{
+  display: flex;
+  gap: 32px;
+}
+
+.ref a {
+ color:#09090B ;
+ transition: 0.3s ease-in-out;
+ 
+}
+
+.ref a:hover {
+ color:#0269BD ;
+ transform: scale(1.10);
+}
+
+.btn-ref a{
+  color: #F4F4F5;
+}
+
+
+@media (max-width: 768px) {
+  .utilidades-do-header {
+    display: none;
+  }
+
+  header {
+    padding-top: 16px;
+  }
+
+  .logo p {
+    font-size: 20px;
+  }
+}
+

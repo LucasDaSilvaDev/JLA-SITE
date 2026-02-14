@@ -1,0 +1,67 @@
+.servicos{
+   background: linear-gradient(to bottom, #b9bdc0 , #d3d6d8 );
+   padding-bottom: 80px;
+}
+
+.servicos h2{
+  padding-top: 160px;
+   font-family: "Inter", sans-serif;
+  font-size: 32px;
+  font-weight: bolder;
+  color: #09090B;
+  text-align: center;
+}
+
+.servicos p{
+  font-weight: bolder;
+  padding-top: 12px;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  color:#0269BD ;
+}
+
+.h4 {
+  padding-top: 16px;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  color:#0269BD ;
+}
+
+.servicos-jla p{
+  padding-top: 12px;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  font-size: medium;
+  color:#09090B ;
+}
+
+@media (max-width: 768px) {
+
+  .servicos h2 {
+    padding-top: 80px; 
+    font-size: 32px;
+  }
+
+  .servicos p {
+    font-size: 14px;
+    padding-inline: 20px;
+  }
+
+  .servicos-jla p {
+    font-size: 14px;
+    line-height: 150%;
+    padding-inline: 20px;
+  }
+
+  .h4 {
+    font-size: 14px;
+    padding-inline: 20px;
+  }
+}
+
+
+
+
+

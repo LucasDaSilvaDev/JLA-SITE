@@ -1,0 +1,33 @@
+.fotos{
+   background: linear-gradient(to bottom, #d3d6d8 , #5f6061 );
+   padding-block: 80px;
+   display: flex;
+   justify-content: center;
+}
+
+.grid-img{
+    display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   gap: 20px;
+}
+
+.grid-img img{
+   border-radius: 8px;
+   width: 400px;
+   height: 400px;
+  
+}
+
+@media (max-width: 768px) {
+   .grid-img{
+    display: grid;
+   grid-template-columns: repeat(1, 1fr);
+   gap: 20px;
+}
+.grid-img img{
+   border-radius: 8px;
+   width: 350px;
+   height: 350px;
+  
+}
+}
